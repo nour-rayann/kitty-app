@@ -1,0 +1,32 @@
+{
+  "name": "study-kitty",
+  "productName": "Kitty",
+  "version": "1.0.0",
+  "description": "A cute black kitten that lives on your desktop and keeps you company while you study or work: focus timer, Pomodoro, study stats and a to-do list.",
+  "main": "main.js",
+  "license": "MIT",
+  "author": "Nouran",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.studykitty.app",
+    "productName": "Kitty",
+    "files": ["main.js", "preload.js", "activity.js", "renderer/**/*", "build/icon.png", "package.json"],
+    "directories": { "output": "dist", "buildResources": "build" },
+    "win": { "target": ["nsis", "portable"], "icon": "build/icon.png" },
+    "nsis": { "oneClick": true, "perMachine": false, "createDesktopShortcut": true, "runAfterFinish": true },
+    "portable": { "artifactName": "Kitty-${version}-portable.exe" },
+    "mac": { "target": ["dmg"], "category": "public.app-category.productivity", "icon": "build/icon.png" },
+    "linux": { "target": ["AppImage"], "category": "Utility", "icon": "build/icon.png" },
+    "publish": { "provider": "github" }
+  }
+}
