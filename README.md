@@ -7,7 +7,7 @@
 
 > *All users must promise to treat her well. No animal abuse here, or I'll call the cops on you!*  
 ## Why Kitty
-- I was procrastinating doing my tasks, so to solve that problem I added the task of creating a cute pet on my screen that will help me focus (I will not be admitting that sometimes I do play with her and not get anything done).
+- I was procrastinating on my tasks, so to solve that problem I added the task of creating a cute pet on my screen that will help me focus (I will not be admitting that sometimes I do play with her and not get anything done).
 - She's a cute black kitten (white is too over-used) that I created based on a plush toy I saw a few months ago and couldn't get over.
 - I live with roommates who are anti-cat :(
 
