@@ -6,9 +6,9 @@
 <p align="center"><img src="docs/screenshot.png" width="760" alt="Kitty reading a book next to her desk card with a running focus timer"></p>
 
 ## Why Kitty
-- I needed to procrastinate doing my tasks by adding a task of creating a cute pet on my screen that will help me focus (I will not be admitting that sometimes I do play with her and not get anything done).
-- She's a cute black kitten (white is too over-used) that I created based on a plush toy I saw a few months ago and couldn't get over it.
-- I live with roommates who are anti-cats :(
+- I was procrastinating doing my tasks, so to solve that problem I added the task of creating a cute pet on my screen that will help me focus (I will not be admitting that sometimes I do play with her and not get anything done).
+- She's a cute black kitten (white is too over-used) that I created based on a plush toy I saw a few months ago and couldn't get over.
+- I live with roommates who are anti-cat :(
 
 ## What she does
 
@@ -17,7 +17,7 @@
 - **Pomodoro, optional.** Focus rounds with short and long breaks. You can set every length. At the end of each round she meows, a chime plays, you get a notification, and she plays with her yarn during your break.
 - **Study stats.** Today's total, a daily goal bar, your streak, a 7-day chart, and the time spent on each task.
 - **To-do list.** On its own tab. Add, edit (double-click), tick off (she dances!), delete with undo, and press ▶ to start the timer on a task.
-- **Pet her.** Move your mouse back and forth over her and she meows.
+- **Pet her.** Move your mouse back and forth over her and she meows(cutest meow ever make sure sound is on).
 - **Mimics you, and learns (optional).** She types when you're working, reads when you're studying, scrolls a phone when you're browsing, watches videos with you, yawns when you're idle, and has the occasional stressed meltdown. A small on-device ML model (an ensemble with conformal prediction) guesses what you're doing. When it's unsure, she asks you, and she learns from your answers. See [how Mimic me learns](docs/how-mimic-learns.md).
 
 ## Download
@@ -56,18 +56,6 @@ npm start          # run Kitty
 npm run dist       # make an installer for your system (output goes to dist/)
 ```
 
-### Publishing a release on GitHub
-
-The workflow in `.github/workflows/release.yml` builds Windows, macOS and Linux versions for you:
-
-1. Push this project to a GitHub repository.
-2. Update `"version"` in `package.json`, for example to `1.0.1`.
-3. Create and push a matching tag:
-   ```bash
-   git tag v1.0.1
-   git push origin v1.0.1
-   ```
-4. Wait for the **Actions** tab to finish (about 10 minutes). A **draft release** with all the installers appears on the Releases page. Check it over, then press **Publish**.
 
 ## How it's made
 
