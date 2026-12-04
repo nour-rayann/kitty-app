@@ -5,6 +5,11 @@
 
 <p align="center"><img src="docs/screenshot.png" width="760" alt="Kitty reading a book next to her desk card with a running focus timer"></p>
 
+## Why Kitty
+- I needed to procrastinate doing my tasks by adding a task of creating a cute pet on my screen that will help me focus (I will not be admitting that sometimes I do play with her and not get anything done).
+- She's a cute black kitten (white is too over-used) that I created based on a plush toy I saw a few months ago and couldn't get over it.
+- I live with roommates who are anti-cats :(
+
 ## What she does
 
 - **Lives on your screen.** Kitty walks around on top of your windows, sits, grooms herself, naps, and plays with a ball of yarn. Clicks pass straight through to your apps unless you click Kitty or her desk card.
